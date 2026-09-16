@@ -70,7 +70,15 @@ REST API testing using Postman and automation frameworks
 
 ## 📊 GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=dark)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Revanthsrj&show_icons=true&theme=dark)
+
+┌─────────────────────────────────────┐
+│       Revanthsrj GitHub Stats       │
+│                                     │
+│ ⭐ Stars       📦 Repositories      │
+│ 📝 Commits    🔀 Contributions      │
+│                                     │
+└─────────────────────────────────────┘
 
 ---
 
