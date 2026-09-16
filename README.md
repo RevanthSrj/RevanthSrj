@@ -76,8 +76,8 @@ REST API testing using Postman and automation frameworks
 
 ## 🤝 Connect With Me
 
-- 💼 LinkedIn: YOUR_LINKEDIN
-- 📧 Email: YOUR_EMAIL
+- 💼 LinkedIn: www.linkedin.com/in/revanth-srj
+- 📧 Email: revanthsrj004@gmail.com
 
 ---
 
