@@ -1,16 +1,84 @@
-## Hi there 👋
+# 👋 Hi, I'm Revanth!
 
-<!--
-**RevanthSrj/RevanthSrj** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🚀 Software QA Automation Engineer | 🧪 Test Automation | 💻 Java | 🎭 Playwright
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🌟 Welcome to My GitHub Profile!
+
+I'm a Software QA Automation Engineer passionate about building
+reliable automation frameworks and delivering high-quality software.
+
+I work with automation testing, Java, Selenium, Playwright,
+TypeScript, API testing, and CI/CD.
+
+---
+
+## 🧑‍💻 About Me
+
+- 🔭 Working on Automation Testing Projects
+- 🌱 Learning Playwright with TypeScript
+- 🧪 Specialized in UI Test Automation
+- ☕ Strong knowledge of Java
+- 🎭 Working with Selenium & Playwright
+- 🚀 Interested in building scalable automation frameworks
+- 📍 Chennai, India
+
+---
+
+## 🛠️ Technical Skills
+
+### Automation Testing
+- Selenium WebDriver
+- Playwright
+- TestNG
+- Cucumber
+- Page Object Model
+- Data Driven Testing
+
+### Programming
+- Java
+- TypeScript
+- JavaScript
+
+### Tools
+- Git
+- GitHub
+- IntelliJ IDEA
+- Eclipse
+- Postman
+- Maven
+
+### CI/CD
+- Jenkins
+- GitHub Actions
+
+---
+
+## 📂 Featured Projects
+
+### 🔹 Selenium Automation Framework
+Java + Selenium + TestNG + Cucumber
+
+### 🔹 Playwright TypeScript Framework
+Playwright + TypeScript + Page Object Model
+
+### 🔹 API Automation
+REST API testing using Postman and automation frameworks
+
+---
+
+## 📊 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=dark)
+
+---
+
+## 🤝 Connect With Me
+
+- 💼 LinkedIn: YOUR_LINKEDIN
+- 📧 Email: YOUR_EMAIL
+
+---
+
+⭐ Thanks for visiting my profile!
